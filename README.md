@@ -1,5 +1,6 @@
 # Comic Reader
 **Built with CustomTkinter + Pillow**
+<img width="2879" height="1799" alt="image" src="https://github.com/user-attachments/assets/2a7fe662-0fdd-4a8f-a21a-9b75e6957452" />
 
 ---
 
